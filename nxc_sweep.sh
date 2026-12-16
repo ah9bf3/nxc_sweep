@@ -137,3 +137,5 @@ for proto in $PROTOS; do
         if [[ -n "$hits" ]]; then
             echo "$hits"
         fi
+    fi
+done
